@@ -1,0 +1,13 @@
+# Graphics
+vendor/lib64/hw/gralloc.mt8173.img.so
+vendor/lib/hw/gralloc.mt8173.img.so
+vendor/lib64/libGLESv1_CM_mtk.so
+vendor/lib64/libGLESv2_mtk.so
+
+# MediaTek Core
+vendor/lib64/libmtk_drvb.so
+vendor/lib64/libion_mtk.so
+
+# Wi-Fi / Bluetooth / Firmware
+vendor/firmware/WMT.cfg
+vendor/firmware/mt6630_patch_e3_1_hdr.bin
