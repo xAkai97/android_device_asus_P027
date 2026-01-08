@@ -1,0 +1,7 @@
+# mount point    fstype    device                                                      flags
+/system          ext4      /dev/block/platform/mtk-msdc.0/11230000.MSDC0/by-name/system    wait
+/cache           ext4      /dev/block/platform/mtk-msdc.0/11230000.MSDC0/by-name/cache     wait
+/data            ext4      /dev/block/platform/mtk-msdc.0/11230000.MSDC0/by-name/userdata  wait,encryptable=footer
+/boot            emmc      /dev/block/platform/mtk-msdc.0/11230000.MSDC0/by-name/boot      defaults
+/recovery        emmc      /dev/block/platform/mtk-msdc.0/11230000.MSDC0/by-name/recovery  defaults
+/external_sd     vfat      /dev/block/mmcblk1p1                                            flags=display="MicroSD";storage;wipeui;removable

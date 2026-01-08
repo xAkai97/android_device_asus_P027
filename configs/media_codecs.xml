@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MediaCodecs>
+    <Include href="media_codecs_google_audio.xml" />
+    <Include href="media_codecs_google_video.xml" />
+    <Decoders>
+        <MediaCodec name="OMX.MTK.VIDEO.DECODER.AVC" type="video/avc" >
+            <Quirk name="requires-allocate-on-input-ports" />
+        </MediaCodec>
+        <MediaCodec name="OMX.MTK.VIDEO.DECODER.HEVC" type="video/hevc" />
+    </Decoders>
+</MediaCodecs>

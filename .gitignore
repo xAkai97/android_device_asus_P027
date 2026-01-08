@@ -7,3 +7,8 @@
 # Local excludes
 .vscode/
 .idea/
+
+*.img
+*.tar.gz
+*~
+.DS_Store

@@ -1,0 +1,3 @@
+type gpu_device, dev_type, mlstrustedobject;
+type ion_device, dev_type, mlstrustedobject;
+type sensors_device, dev_type;

@@ -1,0 +1,3 @@
+/dev/mali0      u:object_r:gpu_device:s0
+/dev/ion        u:object_r:ion_device:s0
+/dev/m_accel_misc   u:object_r:sensors_device:s0

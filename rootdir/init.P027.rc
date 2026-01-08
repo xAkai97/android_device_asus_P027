@@ -1,0 +1,50 @@
+# Import the connectivity script we pulled
+import /init.connectivity.rc
+
+on early-init
+    # MediaTek specific boot stages
+    write /proc/bootprof "INIT:early-init"
+
+on init
+    # Support for the legacy fstab location
+    export LD_PRELOAD libxlog.so
+
+on fs
+    # Mount partitions using the verified fstab
+    mount_all /fstab.mt8173
+
+on post-fs-data
+    # Create folder for Wi-Fi and NVRAM
+    mkdir /data/misc/wifi 0770 wifi wifi
+    mkdir /data/nvram 0771 root system
+    mkdir /data/media 0770 media_rw media_rw
+
+on boot
+    # Graphics - PowerVR/Mali node permissions
+    chmod 0666 /dev/mali0
+    chown system graphics /dev/mali0
+
+# ---------------------------------------------------------
+# MediaTek Services (Verified via ADB)
+# ---------------------------------------------------------
+
+# NVRAM Daemon - Essential for MAC addresses
+service nvram_daemon /vendor/bin/nvram_daemon
+    class main
+    user root
+    group system
+    oneshot
+
+# Thermal Manager
+service thermal_manager /vendor/bin/thermal_manager
+    class main
+    user root
+    group system
+
+# Audio Service
+service audioserver /system/bin/audioserver
+    class main
+    user audioserver
+    group audio camera drmrpc inet media mediadrm net_bt net_bt_admin net_bw_acct
+
+# Add any MediaTek specific services below
