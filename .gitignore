@@ -1,14 +1,4 @@
-# Android build artifacts
-*.pyc
-*.swp
-*~
-.DS_Store
-
-# Local excludes
-.vscode/
-.idea/
-
 *.img
-*.tar.gz
-*~
-.DS_Store
+*.bin
+*.out
+boot_dump.img
