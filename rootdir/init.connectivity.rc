@@ -93,7 +93,7 @@ service wifi2agps /vendor/bin/wifi2agps
     group gps inet
 
 # Updated to use the Vendor Hardware path for LineageOS
-service p2p_supplicant /vendor/bin/hw/wpa_supplicant \
+service p2p_supplicant /system/bin/wpa_supplicant \
     -iwlan0 -Dnl80211 -c/data/misc/wifi/wpa_supplicant.conf \
     -I/system/etc/wifi/wpa_supplicant_overlay.conf -N \
     -ip2p0 -Dnl80211 -c/data/misc/wifi/p2p_supplicant.conf -e/data/misc/wifi/entropy.bin -dd \
@@ -105,7 +105,7 @@ service p2p_supplicant /vendor/bin/hw/wpa_supplicant \
     oneshot
 
 # Updated to use the Vendor Hardware path for LineageOS
-service wpa_supplicant /vendor/bin/hw/wpa_supplicant \
+service wpa_supplicant /system/bin/wpa_supplicant \
     -iwlan0 -Dnl80211 -c/data/misc/wifi/wpa_supplicant.conf -e/data/misc/wifi/entropy.bin -dd \
     -I/system/etc/wifi/wpa_supplicant_overlay.conf \
     -O/data/misc/wifi/sockets -g@android:wpa_wlan0

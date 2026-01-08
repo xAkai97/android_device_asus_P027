@@ -50,8 +50,6 @@ PRODUCT_COPY_FILES += \
 
 # Rootdir / Init Scripts (The "Brain" of the boot process)
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/rootdir/fstab.P027:root/fstab.P027 \
-    $(DEVICE_PATH)/rootdir/fstab.P027:root/fstab.mt8173 \
     $(DEVICE_PATH)/rootdir/init.P027.rc:root/init.mt8173.rc \
     $(DEVICE_PATH)/rootdir/ueventd.mt8173.rc:root/ueventd.mt8173.rc \
     $(DEVICE_PATH)/rootdir/init.connectivity.rc:root/init.connectivity.rc
@@ -59,4 +57,5 @@ PRODUCT_COPY_FILES += \
 # Keylayout (Physical Buttons)
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/keylayout/P027-kpd.kl:system/usr/keylayout/P027-kpd.kl \
-    $(DEVICE_PATH)/keylayout/P027-kpd.kl:system/usr/keylayout/mtk-kpd.kl
+    $(DEVICE_PATH)/keylayout/P027-kpd.kl:system/usr/keylayout/mtk-kpd.kl \
+    $(DEVICE_PATH)/rootdir/fstab.mt8173:root/fstab.mt8173 

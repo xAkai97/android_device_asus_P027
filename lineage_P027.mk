@@ -6,3 +6,6 @@ PRODUCT_DEVICE := P027
 PRODUCT_BRAND := asus
 PRODUCT_MODEL := P027
 PRODUCT_MANUFACTURER := asus
+
+# Call the vendor blobs
+$(call inherit-product, vendor/asus/P027/P027-vendor.mk)

@@ -1,3 +1,5 @@
+# Proprietary files
+# All files
 vendor/firmware/WIFI_RAM_CODE_MT6630
 vendor/firmware/WMT.cfg
 vendor/firmware/mt6630_ant_m1.cfg
@@ -321,3 +323,7 @@ vendor/bin/mnld
 vendor/bin/thermal_manager
 vendor/bin/nvram_daemon
 vendor/bin/audiocmdservice_atci
+vendor/bin/pvrsrvctl
+vendor/bin/wmt_launcher
+vendor/bin/akmd09911
+vendor/bin/msensord

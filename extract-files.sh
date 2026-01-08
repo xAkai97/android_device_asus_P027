@@ -15,4 +15,13 @@ fi
 mkdir -p ../../../vendor/$VENDOR/$DEVICE
 
 # This finds the script 3 folders up from here, regardless of your username
-../../../vendor/cm/build/tools/extract_utils.sh "$DEVICE" "$VENDOR" "$LINEAGE_ROOT"
+HELPER="/home/workx/android/lineage/vendor/cm/build/tools/extract_utils.sh"
+
+# Load the helper functions
+. "${HELPER}"
+
+# 1. Prepare the vendor directory
+setup_vendor "${DEVICE}" "${VENDOR}" "${LINEAGE_ROOT}"
+
+# 2. Extract the files from the source (dump or adb)
+extract "../../../device/${VENDOR}/${DEVICE}/proprietary-files.txt" "${SRC}"

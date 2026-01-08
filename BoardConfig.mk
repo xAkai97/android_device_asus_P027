@@ -96,7 +96,7 @@ BOARD_RECOVERY_WIPE_WIDEPATH := true
 BOARD_HAS_NO_SELECT_BUTTON := true
 
 # Standalone Identity
-TARGET_RECOVERY_FSTAB := device/asus/P027/rootdir/fstab.P027
+TARGET_RECOVERY_FSTAB := device/asus/P027/rootdir/fstab.mt8173
 BOARD_RECOVERY_FSTAB_ID := P027
 
 # Kernel Configuration
@@ -106,7 +106,10 @@ BOARD_KERNEL_IMAGE_NAME := Image.gz-dtb
 
 # Verified Boot Image Offsets
 BOARD_KERNEL_BASE := 0x40000000
-BOARD_KERNEL_PAGESIZE := 2048
+BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_OFFSET := 0x00080000
 BOARD_RAMDISK_OFFSET := 0x04000000
 BOARD_TAGS_OFFSET := 0x0e000000
+
+# Include the vendor configuration
+-include vendor/asus/P027/BoardConfigVendor.mk
