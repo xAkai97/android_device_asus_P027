@@ -327,3 +327,4 @@ vendor/bin/pvrsrvctl
 vendor/bin/wmt_launcher
 vendor/bin/akmd09911
 vendor/bin/msensord
+bin/wpa_supplicant
