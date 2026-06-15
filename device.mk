@@ -4,12 +4,8 @@ $(call inherit-product, vendor/asus/P027/P027-vendor.mk)
 # Inherit from common tablet configuration
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base.mk)
 
-# Graphics - This tells the OS to use the drivers we pulled
-PRODUCT_PACKAGES += \
-    gralloc.mt8173 \
-    libGLESv1_CM_mtk \
-    libGLESv2_mtk \
-    libion_mtk
+# Graphics - The proprietary blobs (gralloc and libion) are copied directly 
+# via PRODUCT_COPY_FILES in P027-vendor.mk. No module declarations are needed.
 
 # Audio - Essential for the tablet to boot past the animation
 PRODUCT_PACKAGES += \
@@ -33,6 +29,7 @@ PRODUCT_CHARACTERISTICS := tablet
 # Hardware Manifest (VINTF)
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/manifest.xml
 
-# Graphics Configuration
+# Graphics Configuration and Fstab
 PRODUCT_COPY_FILES += \
-    $(DEVICE_PATH)/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/egl.cfg
+    device/asus/P027/egl.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/egl.cfg \
+    device/asus/P027/fstab.mt8173:root/fstab.mt8173
